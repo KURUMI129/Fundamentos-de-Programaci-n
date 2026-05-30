@@ -1,0 +1,10 @@
+*.class
+# Archivos de configuracion de IDEs
+.vscode/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+.idea/
+.DS_Store
